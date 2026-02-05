@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Pendaki | Davis Nova Riski</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&family=Bree+Serif&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .font-brand {
+            font-family: 'Bree Serif', serif;
+        }
+
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), 
+                        url('https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .wood-card {
+            background: #ffffff;
+            border-bottom: 4px solid #2d6a4f;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <!-- Header (Aktivitas 1.1) -->
+    <header class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-sm border-b border-stone-200">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-brand text-green-800 tracking-tight">
+                Davis<span class="text-orange-600">Adventure</span>
+            </div>
+            <nav class="hidden md:flex space-x-8 font-semibold text-sm uppercase tracking-wider">
+                <a href="#home" class="hover:text-green-700 transition-colors">Beranda</a>
+                <a href="#about" class="hover:text-green-700 transition-colors">Profil</a>
+                <a href="#skills" class="hover:text-green-700 transition-colors">Keahlian</a>
+                <a href="#log" class="hover:text-green-700 transition-colors">Catatan Gunung</a>
+                <a href="#contact" class="hover:text-green-700 transition-colors">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section (Aktivitas 1.2) -->
+    <section id="home" class="h-[90vh] flex items-center justify-center hero-bg text-white px-6">
+        <div class="text-center">
+            <h1 class="text-5xl md:text-7xl font-brand mb-6">Mendaki Bukan Sekadar Hobi.</h1>
+            <p class="text-xl md:text-2xl font-light mb-10 max-w-2xl mx-auto opacity-90">
+                Catatan perjalanan, pengalaman lapangan, dan dedikasi untuk pelestarian alam oleh Davis Nova Riski.
+            </p>
+            <a href="#log" class="bg-orange-600 hover:bg-orange-700 text-white px-8 py-4 rounded-full font-bold transition-all inline-block shadow-lg">
+                Lihat Catatan Pendakian
+            </a>
+        </div>
+    </section>
+
+    <!-- Profil (Aktivitas 1.3) -->
+    <section id="about" class="py-20 px-6 max-w-5xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="rounded-2xl overflow-hidden shadow-xl rotate-2">
+                <img src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&q=80&w=1000" alt="Davis di Gunung">
+            </div>
+            <div>
+                <h2 class="text-3xl font-brand text-green-800 mb-6 underline decoration-orange-500 underline-offset-8">Tentang Saya</h2>
+                <p class="text-lg leading-relaxed mb-6 italic">
+                    "Alam adalah guru terbaik bagi mereka yang mau melangkah lebih jauh."
+                </p>
+                <p class="leading-relaxed mb-6">
+                    Nama saya **Davis Nova Riski**. Saya adalah seorang penggiat alam bebas yang fokus pada kegiatan pendakian gunung dan konservasi. Bagi saya, portofolio ini adalah bentuk tanggung jawab saya terhadap setiap langkah yang telah saya ambil di tanah-tanah tertinggi Indonesia.
+                </p>
+                <div class="flex gap-4">
+                    <div class="text-center p-4 bg-green-50 rounded-xl flex-1">
+                        <span class="block text-2xl font-bold text-green-800">10+</span>
+                        <span class="text-sm text-green-600">Gunung Didaki</span>
+                    </div>
+                    <div class="text-center p-4 bg-green-50 rounded-xl flex-1">
+                        <span class="block text-2xl font-bold text-green-800">3 Tahun</span>
+                        <span class="text-sm text-green-600">Pengalaman</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keahlian Lapangan (Aktivitas 1.4) -->
+    <section id="skills" class="py-20 bg-green-900 text-white px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-16">
+                <h2 class="text-3xl font-brand mb-4">Keahlian Lapangan</h2>
+                <p class="opacity-70 italic text-sm">Persiapan teknis yang saya miliki untuk memastikan keselamatan di alam liar.</p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="p-6 border border-white/20 rounded-2xl hover:bg-white/10 transition-all">
+                    <i data-lucide="map" class="mb-4 text-orange-500"></i>
+                    <h3 class="font-bold mb-2">Navigasi Darat</h3>
+                    <p class="text-sm opacity-70">Mahir membaca peta kontur, penggunaan kompas bidik, dan GPS.</p>
+                </div>
+                <div class="p-6 border border-white/20 rounded-2xl hover:bg-white/10 transition-all">
+                    <i data-lucide="tent" class="mb-4 text-orange-500"></i>
+                    <h3 class="font-bold mb-2">Manajemen Camp</h3>
+                    <p class="text-sm opacity-70">Ahli dalam penataan logistik, pemilihan lokasi bivak, dan memasak di alam.</p>
+                </div>
+                <div class="p-6 border border-white/20 rounded-2xl hover:bg-white/10 transition-all">
+                    <i data-lucide="first-aid" class="mb-4 text-orange-500"></i>
+                    <h3 class="font-bold mb-2">P3K Gunung</h3>
+                    <p class="text-sm opacity-70">Penanganan darurat untuk hipotermia, terkilir, dan penyakit ketinggian (AMS).</p>
+                </div>
+                <div class="p-6 border border-white/20 rounded-2xl hover:bg-white/10 transition-all">
+                    <i data-lucide="camera" class="mb-4 text-orange-500"></i>
+                    <h3 class="font-bold mb-2">Dokumentasi</h3>
+                    <p class="text-sm opacity-70">Fotografi alam liar dan pembuatan konten jurnal perjalanan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Log Pendakian (Aktivitas 1.5) -->
+    <section id="log" class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-brand text-green-800 mb-4">Log Pendakian</h2>
+            <p class="text-stone-500">Beberapa puncak yang telah menjadi saksi perjuangan.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Gunung 1 -->
+            <div class="wood-card rounded-2xl overflow-hidden shadow-md">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1589182373726-e4f658ab50f0?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover hover:scale-105 transition-transform">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-4 text-xs font-bold text-orange-600 uppercase">
+                        <span>Jawa Tengah</span>
+                        <span>3142 MDPL</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Gunung Merbabu</h3>
+                    <p class="text-sm text-stone-600 mb-4 italic">"Jalur Selo dengan padang sabana yang luar biasa."</p>
+                    <ul class="text-xs space-y-2 text-stone-500">
+                        <li>• Pendakian Tim (4 Orang)</li>
+                        <li>• Cuaca: Cerah - Ekstrim Dingin</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Gunung 2 -->
+            <div class="wood-card rounded-2xl overflow-hidden shadow-md">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1544281679-53571510c63e?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover hover:scale-105 transition-transform">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-4 text-xs font-bold text-orange-600 uppercase">
+                        <span>Lombok</span>
+                        <span>3726 MDPL</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Gunung Rinjani</h3>
+                    <p class="text-sm text-stone-600 mb-4 italic">"Keindahan Segara Anak yang tak terlupakan."</p>
+                    <ul class="text-xs space-y-2 text-stone-500">
+                        <li>• Ekspedisi 4 Hari 3 Malam</li>
+                        <li>• Jalur Sembalun - Senaru</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Gunung 3 -->
+            <div class="wood-card rounded-2xl overflow-hidden shadow-md">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover hover:scale-105 transition-transform">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-4 text-xs font-bold text-orange-600 uppercase">
+                        <span>Jawa Timur</span>
+                        <span>3676 MDPL</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Gunung Semeru</h3>
+                    <p class="text-sm text-stone-600 mb-4 italic">"Atap Jawa yang penuh tantangan pasir."</p>
+                    <ul class="text-xs space-y-2 text-stone-500">
+                        <li>• Pendakian Organisasi</li>
+                        <li>• Target: Puncak Mahameru</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gear List (Karya Tambahan) -->
+    <section class="py-20 bg-stone-100 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-brand text-green-800 mb-8 tracking-wide uppercase">Peralatan Andalan</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="px-6 py-2 bg-white rounded-full border border-stone-300 text-sm">Carrier 60L</span>
+                <span class="px-6 py-2 bg-white rounded-full border border-stone-300 text-sm">Tenda Dome 4P</span>
+                <span class="px-6 py-2 bg-white rounded-full border border-stone-300 text-sm">Sepatu Trekking Mid-cut</span>
+                <span class="px-6 py-2 bg-white rounded-full border border-stone-300 text-sm">Kompor Windproof</span>
+                <span class="px-6 py-2 bg-white rounded-full border border-stone-300 text-sm">Sleeping Bag Polar</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak (Aktivitas 1.7) -->
+    <section id="contact" class="py-20 px-6 text-center">
+        <div class="max-w-xl mx-auto border-2 border-dashed border-stone-300 p-10 rounded-3xl">
+            <h2 class="text-3xl font-brand text-green-800 mb-6 underline decoration-orange-500 underline-offset-8">Mari Berbagi Cerita</h2>
+            <p class="mb-10 text-stone-600">Ingin mendaki bareng atau butuh panduan untuk pendakian pertamamu? Hubungi saya:</p>
+            <div class="space-y-4 font-bold">
+                <p class="text-lg"><i data-lucide="mail" class="inline w-5 h-5 mr-2 text-orange-600"></i> davisnovariski@email.com</p>
+                <p class="text-lg"><i data-lucide="phone" class="inline w-5 h-5 mr-2 text-orange-600"></i> 0812-3456-7890</p>
+            </div>
+            <div class="mt-10 flex justify-center gap-6">
+                <a href="#" class="text-stone-400 hover:text-green-700"><i data-lucide="instagram"></i></a>
+                <a href="#" class="text-stone-400 hover:text-green-700"><i data-lucide="facebook"></i></a>
+                <a href="#" class="text-stone-400 hover:text-green-700"><i data-lucide="github"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Aktivitas 1.8) -->
+    <footer class="py-10 bg-green-950 text-white text-center">
+        <p class="text-sm opacity-60">&copy; 2026 Davis Nova Riski - Lestari Alamku!</p>
+        <p class="text-[10px] mt-2 tracking-[3px] uppercase">Salam Rimba</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
